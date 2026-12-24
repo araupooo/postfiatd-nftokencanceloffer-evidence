@@ -1,0 +1,254 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type28_delegatable_required_offers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_nft_v1_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_gate_before_flag_mask",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_empty_list_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_single_id_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_max_500_ids_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_501_ids_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_adjacent_duplicate_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonadjacent_duplicate_sorted_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_unsorted_unique_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_500_with_duplicate_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_501_with_duplicate_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "lt_nftoken_offer_fields",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "field_and_cap_constants",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "has_expired_no_expiration",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "has_expired_future_expiration",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "has_expired_equal_boundary",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "has_expired_past_expiration",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_offer_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_all_missing_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_type_stranger_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_type_expired_still_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_wrong_type_owner_still_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_expired_stranger_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_expired_destination_other_stranger_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unexpired_owner_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_expiration_owner_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unexpired_destination_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unexpired_stranger_no_destination_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unexpired_stranger_destination_other_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_future_expiration_stranger_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_mixed_missing_owner_expired_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_one_stranger_among_ok_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_first_bad_index_reported",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_owner_cancels_sell_and_buy_offers",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_single_delete_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_missing_skipped_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_all_missing_no_deletions_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_multiple_deletes_in_order",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_delete_fail_first_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_delete_fail_second_keeps_first_deleted",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "doapply_missing_between_deletes_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_wrong_type_false_no_dirs",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_owner_dir_fail_false",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_sell_offer_uses_nft_sells",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_buy_offer_uses_nft_buys",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_nft_dir_fail_after_owner_dir_removed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "delete_success_owner_count_minus_one_erased",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "3b2c2ec240566b97073a857c83270a7a951b1dfe2aa8be9e9cdcc3df7271f03c",
+  "overall_pass": true,
+  "passed": 49,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 49
+}
